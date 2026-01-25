@@ -1,0 +1,9 @@
+ITEM.name = "2000 Токенов"
+ITEM.uniqueID = "tocen_10"
+ITEM.model = "models/notes/stack.mdl"
+ITEM.skin = 6
+ITEM.width = 1
+ITEM.height = 1
+ITEM.description = "Это обычный токен, после 7-часовой войны и появления Вселенского Союза токен считается всеобщей валютой, он есть у каждого гражданина Сити-77, на него можно купить еду, одежду, транспорт и многое другое."
+ITEM.category = "Бумага"
+ITEM.bDropOnDeath = true
