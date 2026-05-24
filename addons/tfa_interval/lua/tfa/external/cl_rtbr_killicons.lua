@@ -1,0 +1,22 @@
+local kicol = Color(255, 80, 0, 255)
+
+local function CSDFont()
+	surface.CreateFont("CSTypeDeath", {font = "csd", size = 42 * (ScrH() / 480), weight = 0, additive = true})
+end
+CSDFont()
+hook.Add("OnScreenSizeChanged", "RTBR_CSDFontUpdate", CSDFont)
+
+killicon.AddFont("tfa_rtbr_akm", "CSTypeDeath", "b", kicol)
+killicon.AddFont("tfa_rtbr_alyxgun", "HL2MPTypeDeath", "-", kicol)
+killicon.AddFont("tfa_rtbr_annabelle", "HL2MPTypeDeath", "0", kicol)
+killicon.AddFont("tfa_rtbr_crossbow", "HL2MPTypeDeath", "1", kicol)
+killicon.AddFont("tfa_rtbr_crowbar", "HL2MPTypeDeath", "6", kicol)
+killicon.AddFont("tfa_rtbr_hmg", "CSTypeDeath", "z", kicol)
+killicon.AddFont("tfa_rtbr_iceaxe", "HL2MPTypeDeath", "6", kicol)
+killicon.Add("tfa_rtbr_oicw", "vgui/killicons/tfa_rtbr_oicw", kicol)
+killicon.AddFont("tfa_rtbr_pistol", "HL2MPTypeDeath", "-", kicol)
+killicon.AddFont("tfa_rtbr_shotgun", "HL2MPTypeDeath", "0", kicol)
+killicon.AddFont("tfa_rtbr_smg1", "HL2MPTypeDeath", "/", kicol)
+killicon.AddFont("tfa_rtbr_smg2", "CSTypeDeath", "x", kicol)
+killicon.AddFont("tfa_rtbr_sniperrifle", "CSTypeDeath", "r", kicol)
+killicon.AddFont("tfa_rtbr_stunstick", "HL2MPTypeDeath", "!", kicol)

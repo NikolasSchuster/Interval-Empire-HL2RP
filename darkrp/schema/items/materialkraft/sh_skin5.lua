@@ -1,9 +1,0 @@
-ITEM.uniqueID = "skin5"
-ITEM.name = "Чешуя стража муравьиного льва"
-ITEM.skin = 7
-ITEM.description = "Очень прочный хитин труден в обработке, но хорош на защите."
-ITEM.category = "Компоненты"
-ITEM.width = 1
-ITEM.height = 1
-ITEM.model = "models/mosi/fnv/props/junk/hide.mdl"
-ITEM.bDropOnDeath = true

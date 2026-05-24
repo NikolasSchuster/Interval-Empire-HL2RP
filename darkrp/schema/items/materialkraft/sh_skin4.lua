@@ -1,9 +1,0 @@
-ITEM.uniqueID = "skin4"
-ITEM.name = "Чешуя муравьиного льва"
-ITEM.skin = 6
-ITEM.description = "Хорошо уплотненный хитин большого жука."
-ITEM.category = "Компоненты"
-ITEM.width = 1
-ITEM.height = 1
-ITEM.model = "models/mosi/fnv/props/junk/hide.mdl"
-ITEM.bDropOnDeath = true

@@ -1,3 +1,0 @@
-ITEM.name = "Food Base"
-ITEM.description = "Just for file structuring, not an item."
-ITEM.category = "Еда"

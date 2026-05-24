@@ -1,0 +1,1 @@
+opkak_utils = opkak_utils or {}

@@ -1,9 +1,0 @@
-ITEM.uniqueID = "can_paint"
-ITEM.name = "Банка с краской"
-ITEM.description = "Банка с краской. Говорят, что если красить ей без респиратора (Который запрещен), вы войдете в интересный мир чудес до тех пор, пока вас не разбудят заботливые пинки Г.О."
-ITEM.category = "Мусор"
-ITEM.width = 2
-ITEM.height = 2
-ITEM.skin = 2
-ITEM.model = "models/props_se/storage/paintbucket01.mdl"
-ITEM.bDropOnDeath = true

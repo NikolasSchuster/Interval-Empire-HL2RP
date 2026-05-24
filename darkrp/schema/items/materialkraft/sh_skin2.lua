@@ -1,9 +1,0 @@
-ITEM.uniqueID = "skin2"
-ITEM.name = "Чишуя ядовитого хедкраба"
-ITEM.skin = 5
-ITEM.description = "Хорошее качество, темный цвет отлично маскирует."
-ITEM.category = "Компоненты"
-ITEM.width = 1
-ITEM.height = 1
-ITEM.model = "models/mosi/fnv/props/junk/hide.mdl"
-ITEM.bDropOnDeath = true
