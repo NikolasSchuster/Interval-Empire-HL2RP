@@ -1,0 +1,9 @@
+ITEM.uniqueID = "skin1"
+ITEM.name = "Шкура хедкраба"
+ITEM.skin = 1
+ITEM.description = "Шкура обычного хедкраба на прочность слабовата, но подойдет для обработки."
+ITEM.category = "Компоненты"
+ITEM.width = 1
+ITEM.height = 1
+ITEM.model = "models/mosi/fnv/props/junk/hide.mdl"
+ITEM.bDropOnDeath = true

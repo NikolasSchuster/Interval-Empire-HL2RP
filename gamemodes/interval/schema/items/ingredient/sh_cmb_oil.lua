@@ -1,0 +1,10 @@
+ITEM.uniqueID = "cmb_oil"
+ITEM.name = "Синтетическое масло"
+ITEM.description = "Слизистая, но в целом полезная бутылка масла, используемого для жарки, запекания и варки пищевых ингредиентов."
+ITEM.category = "Ингредиент"
+ITEM.width = 1
+ITEM.height = 1
+ITEM.model = "models/bioshockinfinite/jin_bottle.mdl"
+ITEM.cost = 15
+ITEM.maxStock = 5
+ITEM.bDropOnDeath = true

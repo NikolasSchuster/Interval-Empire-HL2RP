@@ -1,0 +1,15 @@
+ITEM.name = "Пончик"
+ITEM.model = "models/willardnetworks/food/bagel1.mdl"
+ITEM.description = "Немного сухой пончик, покрытый сахаром"
+ITEM.useSound = "food/eating_long.wav"
+ITEM.width = 1
+ITEM.category = "[FOOD] Еда"
+ITEM.height = 1
+ITEM.price = 10
+ITEM.bDropOnDeath = true
+ITEM.destroy_item = true
+ITEM.thirst_amount = 0
+ITEM.hunger_amount = 25
+ITEM.drunk_amount = 0
+ITEM.staminaAmount = 0
+ITEM.quantity = 1

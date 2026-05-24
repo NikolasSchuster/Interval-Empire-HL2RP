@@ -1,0 +1,8 @@
+
+database:
+  adapter: "mysqloo"
+  hostname: "46.174.53.43"
+  username: "u440_gVo1oioJS9"
+  password: "T!8=7jXjWp1lDyZEXM8+ZXIX"
+  database: "s440_Interval"
+  port: 3306

@@ -1,0 +1,7 @@
+"interval"
+{
+	"title"  		"HL2:BETA RP | Interval Imperial"
+	"base"			"base"
+	"maps"			"^rp_"
+   	"menusystem"	"1"
+}

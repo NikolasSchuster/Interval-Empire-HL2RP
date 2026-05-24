@@ -1,0 +1,13 @@
+ITEM.name = "Кочан капусты"
+ITEM.model = "models/synapse/alyxports/bread01a.mdl"
+ITEM.description = "Кочан капусты, и где ее вообще выращивают?"
+ITEM.useSound = "food/crunchy_double.wav"
+ITEM.width = 1
+ITEM.category = "[FOOD] Еда"
+ITEM.height = 1
+ITEM.price = 10
+ITEM.bDropOnDeath = true
+ITEM.destroy_item = true
+ITEM.thirst_amount = 0
+ITEM.hunger_amount = 15
+ITEM.quantity = 4
